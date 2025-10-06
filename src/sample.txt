@@ -1,0 +1,10 @@
+The quick brown fox jumps over the lazy dog
+Programming in Rust is fun and safe
+This is a sample text file
+Multiple lines with different content
+Some lines may contain UPPERCASE words
+rust is a systems programming language
+RUST has great memory safety features
+Testing search patterns
+Line with numbers 12345
+Last line of the file
